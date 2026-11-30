@@ -27,7 +27,7 @@ SafeStride 5K takes you from zero to running a 5K without accounts, subscription
 
 
 
-<img width="600" alt="demo" src="https://github.com/user-attachments/assets/a59cb6d9-c924-4b3b-a699-24cb3063b0d9" />
+<img width="300" alt="demo" src="https://github.com/user-attachments/assets/a59cb6d9-c924-4b3b-a699-24cb3063b0d9" />
 
 ---
 
