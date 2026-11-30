@@ -26,8 +26,9 @@ SafeStride 5K takes you from zero to running a 5K without accounts, subscription
 > **Download:** You can grab the signed `v1.0.0` APK on the [GitHub Releases](https://github.com/sokar5555/SafeStride-5K-App/releases/tag/v1.0.0) page.
 
 
-<img width="300" alt="demo" src="https://github.com/user-attachments/assets/a59cb6d9-c924-4b3b-a699-24cb3063b0d9" />
-
+<p align="center">
+  <img width="300" alt="SafeStride 5K Demo" src="https://github.com/user-attachments/assets/a59cb6d9-c924-4b3b-a699-24cb3063b0d9" />
+</p>
 
 ---
 
