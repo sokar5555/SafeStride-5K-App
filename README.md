@@ -25,11 +25,22 @@ SafeStride 5K takes you from zero to running a 5K without accounts, subscription
 
 > **Download:** You can grab the signed `v1.0.0` APK on the [GitHub Releases](https://github.com/sokar5555/SafeStride-5K-App/releases/tag/v1.0.0) page.
 
+
+
+<img width="600" alt="demo" src="https://github.com/user-attachments/assets/a59cb6d9-c924-4b3b-a699-24cb3063b0d9" />
+
 ---
 
 ## How It Was Built (Antigravity + Human Review)
 
-This app wasn't generated from a single prompt. I built it across 10 phases using **Antigravity** as the autonomous coding agent, paired with constant back-and-forth review and real-device testing.
+This app wasn't generated from a single prompt. I built it across 10 phases using across 10 phases with the Antigravity coding agent. I handled the architecture and reviews; the agent handled the boilerplate coding.
+
+* **What I designed:** The 10-phase plan, offline-first Room schema, Hilt DI setup, adaptive 5K pacing and volume-progression rules, and all code/UI reviews.
+* **What the agent sped up:** Jetpack Compose UI boilerplate, DAO/repository wiring, Google Maps and audio-ducking scaffolding, and initial test drafts once the specs were set.
+* **Guardrails (103 automated tests):** Nothing moved to the next phase without passing unit and integration tests for GPS telemetry, offline persistence, and pacing logic.
+**What this caught:** Incompatible dependencies, misaligned UI elements, broken audio cues, unresponsive buttons, and a workout editor bug where pills wouldn't drag properly.<img width="1080" height="2400" alt="demo" src="https://github.com/user-attachments/assets/8e5b2290-9f80-4d6c-91dc-4a9ff3a32f72" />
+
+
 
 ### Setting the Rules Up Front
 Before writing app code, I wrote [`AGENTS.md`](AGENTS.md) and [`PROJECT_PLAN.md`](PROJECT_PLAN.md) to set clear architectural boundaries:
@@ -48,6 +59,7 @@ Most of the quality came from going back and forth after each autonomous pass:
 - **Code Review:** Reviewing diffs caught real edge cases early. Together we replaced Mockito mocks with simple fakes, stopped cancelled workouts from marking calendar days as completed, hardened GPS filtering against stale timestamps and cross-workout jumps, fixed active-workout recovery when reopening the app mid-run, and pulled a hardcoded Maps API key out into `local.properties` before cutting a release.
 - **On-Device UI/UX Tweaks:** Running builds directly on a Pixel surfaced feel issues that unit tests can't catch. A lot of iterations went into tuning overscroll bounce and tap recoil so cards wouldn't shift under your finger, shortening navigation transitions that briefly blocked taps, anchoring the bottom bar so tabs didn't jump, keeping `START NOW` / `START WORKOUT` labels on a single line, cleaning up active-run controls, and dialing in edge-to-edge insets and Dark Mode colors.
 - **Adding Features Beyond the Original MVP:** Once the core 9-week plan felt solid, we kept expanding the scope through discussion: adding the Custom Workout Builder with drag-to-reorder, Free Run / Free Walk with live mid-workout switching, optional +10% weekly post-5K extensions with a configurable Long Run day, 30s/10s/5s countdown voice cues that duck background music, and local JSON export/restore.
+
 
 ---
 
