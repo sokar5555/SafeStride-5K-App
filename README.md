@@ -38,7 +38,7 @@ I designed and built SafeStride 5K over 10 phases using the Antigravity coding a
 
 ### Setting the Rules Up Front
 
-Before writing any app code, I drafted the project specifications from scratch—listing every feature I wanted, along with the design philosophy, color scheme, and user experience I had in mind. I then used Gemini to turn those specs into a structured 10-phase plan.
+Before writing any app code, I drafted the project specifications from scratch. Here, I listed every feature I wanted, along with the design philosophy, color scheme, and user experience I had in mind. I then used Gemini to turn those specs into a structured 10-phase plan.
 
 Those specs became [`AGENTS.md`](AGENTS.md) and [`PROJECT_PLAN.md`](PROJECT_PLAN.md), setting clear architectural boundaries up front:
 - Keep business logic and GPS code out of Compose UI and ViewModels.
