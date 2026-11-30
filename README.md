@@ -26,8 +26,8 @@ SafeStride 5K takes you from zero to running a 5K without accounts, subscription
 > **Download:** You can grab the signed `v1.0.0` APK on the [GitHub Releases](https://github.com/sokar5555/SafeStride-5K-App/releases/tag/v1.0.0) page.
 
 
-
 <img width="300" alt="demo" src="https://github.com/user-attachments/assets/a59cb6d9-c924-4b3b-a699-24cb3063b0d9" />
+
 
 ---
 
@@ -38,7 +38,7 @@ This app wasn't generated from a single prompt. I built it across 10 phases usin
 * **What I designed:** The 10-phase plan, offline-first Room schema, Hilt DI setup, adaptive 5K pacing and volume-progression rules, and all code/UI reviews.
 * **What the agent sped up:** Jetpack Compose UI boilerplate, DAO/repository wiring, Google Maps and audio-ducking scaffolding, and initial test drafts once the specs were set.
 * **Guardrails (103 automated tests):** Nothing moved to the next phase without passing unit and integration tests for GPS telemetry, offline persistence, and pacing logic.
-**What this caught:** Incompatible dependencies, misaligned UI elements, broken audio cues, unresponsive buttons, and a workout editor bug where pills wouldn't drag properly.<img width="1080" height="2400" alt="demo" src="https://github.com/user-attachments/assets/8e5b2290-9f80-4d6c-91dc-4a9ff3a32f72" />
+**What this caught:** Incompatible dependencies, misaligned UI elements, broken audio cues, unresponsive buttons, and a workout editor bug where pills wouldn't drag properly.
 
 
 
