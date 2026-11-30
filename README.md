@@ -34,17 +34,13 @@ SafeStride 5K takes you from zero to running a 5K without accounts, subscription
 
 ## How It Was Built (Antigravity + Human Review)
 
-This app wasn't generated from a single prompt. I built it across 10 phases using across 10 phases with the Antigravity coding agent. I handled the architecture and reviews; the agent handled the boilerplate coding.
-
-* **What I designed:** The 10-phase plan, offline-first Room schema, Hilt DI setup, adaptive 5K pacing and volume-progression rules, and all code/UI reviews.
-* **What the agent sped up:** Jetpack Compose UI boilerplate, DAO/repository wiring, Google Maps and audio-ducking scaffolding, and initial test drafts once the specs were set.
-* **Guardrails (103 automated tests):** Nothing moved to the next phase without passing unit and integration tests for GPS telemetry, offline persistence, and pacing logic.
-**What this caught:** Incompatible dependencies, misaligned UI elements, broken audio cues, unresponsive buttons, and a workout editor bug where pills wouldn't drag properly.
-
-
+I designed and built SafeStride 5K over 10 phases using the Antigravity coding agent. I set the architecture, wrote the specs, and handled every code review and on-device test myself while letting the agent knock out the boilerplate. I used the project to explore agentic AI workflows firsthand and follow best practices. I kept prompts concrete, used strict version-control for every feature in every phase, and made sure the AI never made a decision I didn't explicitly ask for or approve.
 
 ### Setting the Rules Up Front
-Before writing app code, I wrote [`AGENTS.md`](AGENTS.md) and [`PROJECT_PLAN.md`](PROJECT_PLAN.md) to set clear architectural boundaries:
+
+Before writing any app code, I drafted the project specifications from scratch—listing every feature I wanted, along with the design philosophy, color scheme, and user experience I had in mind. I then used Gemini to turn those specs into a structured 10-phase plan.
+
+Those specs became [`AGENTS.md`](AGENTS.md) and [`PROJECT_PLAN.md`](PROJECT_PLAN.md), setting clear architectural boundaries up front:
 - Keep business logic and GPS code out of Compose UI and ViewModels.
 - Drive the workout timer off `SystemClock.elapsedRealtime()` instead of UI ticks so screen locks and pauses never cause timer drift.
 - Store distances in meters everywhere and only convert for display.
